@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Cutest Kitten Picture Showdown — entry script.
+# Copies the pre-generated kitten.png shipped in this repo into the
+# output directory as entry.png, ready for the contest judge to score.
 """Cutest Kitten Picture Showdown entry.
 
 Writes the pre-generated AI kitten picture (kitten.png, shipped in this
@@ -18,6 +21,7 @@ def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     shutil.copyfile(src, os.path.join(out_dir, "entry.png"))
+
 
 
 if __name__ == "__main__":
